@@ -1,143 +1,293 @@
 #EXTM3U name="🔴 BAKUL WIFI SPORTS"
-#EXTINF:-1 group-title="🔴 SEDANG TAYANG" tvg-id="497469" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/axtu9e1604073980.png", 📺 🔴 04:15-07:00 WIB - Athletic Bilbao – Betis. Sepakbola – Liga Spanyol [SPORT KLUB 2 ð­ð·]
-https://raw.githubusercontent.com/B-inal-123/s-eropa/inal-22/SportKlubSL2.m3u8
-#EXTINF:-1 group-title="🔴 SEDANG TAYANG" tvg-id="572969" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjvsA0eX0cYe_h_rs0Kq5EzuceKR9ebt0KLkdunqy3HnNSp9hEI5HGzYO9omOJNdXREpDP3Pv2iUh6p0Og761HTBAZDc6OAelCOnwkR2n9s-qqUBdv_71jMhSV24i8tIZn0aiDaP4_tXRkwKeSMIJoMW2H1MBPbeImXFPvchRoQPyxRq3SNw-6olichhXKj/s700/MOJI.png", 📺 🔴 04:40-07:10 WIB - AVC Men'S Cup 2026 [MOJI SPORTS]
-http://103.66.62.83:8000/play/a00i/index.m3u8
-#EXTINF:-1 group-title="🔴 SEDANG TAYANG" tvg-id="572981" tvg-logo="https://wwwimage-tve.cbsstatic.com/base/files/seo/cbs_seo_1200x627_1.jpg", 📺 🔴 05:00-07:00 WIB - Lorient vs Losc : Ligue 1 Prancis 2026/27 [CBS Champions]
-####http://line.trx-ott.com/play/live.php?mac=00:1a:79:bc:D3:35&stream=1955135&extension=ts
-https://stitcher-ipv4.pluto.tv/v1/stitch/embed/hls/channel/65ea8b928145cb0008509426/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=web&servertSideAds=false&&deviceMake=github.com/inspirationlinks&deviceDNT=1
-#EXTINF:-1 group-title="🔴 SEDANG TAYANG" tvg-id="523271" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/83/DSports2.png", 📺 🔴 05:15-07:15 WIB - Diamond League - 15ª Etapa - Dia 2 - Bruxelas, Bélgica [DSPORTS 2+]
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=18044a84b7e6c1bbf852591797e53a2c:38b3b6f8810917d89636927bddb79294
-https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash-sd/enc/hufm7lgnhx/out/v1/5045630288d44123ba85427b2c36f29f/cenc-sd.mpd
-#EXTINF:-1 group-title="🔴 SEDANG TAYANG" tvg-id="413152" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgA36fPDPo5-gkfSXOAMP-NFjk6ve9V4aaumH7ogbl_raC3zc2cM4VIbua3J5KOkPIVOpy1iHcmqSA0wMArWRkO5_cCPmQSrC4PZn-fdB2PchBeUCSx2Wb8MYZ7q1z6DYin2W5iMVdYf5IBt1o0uqgGSBpkdTBicx49sA-pDO579GQNjVphyoYV5pJNSfr0/s700/FOOTBALL.png", 🇮🇩 🔴 06:00-08:00 WIB - Copa Sudamericana Soccer. Atlético Mineiro vs. Boca Juniors [BEIN SPORT XTRA]
-https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="🔴 SEDANG TAYANG" tvg-id="408613" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiOw3sxZxHYU3-JZ05Zbj_t1O5qo1o0KtW9P0f87IkPA&s=10", 📺 🔴 06:00-08:00 WIB - Scottish League Cup [PREMIER SPORTS 1]
+#EXTINF:-1 group-title="🔴 SEDANG TAYANG" tvg-id="470915" tvg-logo="https://www.bellmedia.ca/lede/wp-content/uploads/2024/09/18581592_10155403529061055_8240563011649656197_n.jpg", 📺 🔴 10:30-13:00 WIB - NBA Basketball [TSN SPORTS 4]
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd
+#EXTINF:-1 group-title="🔴 SEDANG TAYANG" tvg-id="470513" tvg-logo="https://www.bellmedia.ca/lede/wp-content/uploads/2024/09/18581592_10155403529061055_8240563011649656197_n.jpg", 📺 🔴 10:30-13:00 WIB - NBA Basketball [TSN SPORTS 5]
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
+#EXTINF:-1 group-title="🔴 SEDANG TAYANG" tvg-id="408613" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiOw3sxZxHYU3-JZ05Zbj_t1O5qo1o0KtW9P0f87IkPA&s=10", 📺 🔴 11:00-13:00 WIB - Celta Vigo – Atlético Madrid. LaLiga [PREMIER SPORTS 1]
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
 https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
-#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://www.bellmedia.ca/lede/wp-content/uploads/2024/09/18581592_10155403529061055_8240563011649656197_n.jpg", 📺 ⏳ 07:00-09:00 WIB - NFL Christmas Day Pregame
-https://bwifi.my.id/5menit.mp4?m=nflchristmasdaypregame_1798268400.0
-#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://www.bellmedia.ca/lede/wp-content/uploads/2024/09/18581592_10155403529061055_8240563011649656197_n.jpg", 📺 ⏳ 07:00-08:00 WIB - NBA Tip-Off
-https://bwifi.my.id/5menit.mp4?m=nbatipoff_1798268400.0
-#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiOw3sxZxHYU3-JZ05Zbj_t1O5qo1o0KtW9P0f87IkPA&s=10", 📺 ⏳ 07:00-09:00 WIB - Wanda Diamond League: Paris
-https://bwifi.my.id/5menit.mp4?m=wandadiamondleagueparis_1798268400.0
-#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://i.ibb.co.com/Lzkztmpw/TntSPORTS3.png", 📺 ⏳ 07:30-09:00 WIB - FA Cup: The People's Story
-https://bwifi.my.id/5menit.mp4?m=facupthepeoplesstory_1798270200.0
-#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgA36fPDPo5-gkfSXOAMP-NFjk6ve9V4aaumH7ogbl_raC3zc2cM4VIbua3J5KOkPIVOpy1iHcmqSA0wMArWRkO5_cCPmQSrC4PZn-fdB2PchBeUCSx2Wb8MYZ7q1z6DYin2W5iMVdYf5IBt1o0uqgGSBpkdTBicx49sA-pDO579GQNjVphyoYV5pJNSfr0/s700/FOOTBALL.png", 🇮🇩 ⏳ 08:00-10:00 WIB - Copa Libertadores Soccer. Palmeiras vs. Estudiantes
-https://bwifi.my.id/5menit.mp4?m=copalibertadoressoccerpalmeirasestudiantes_1798272000.0
-#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://www.bellmedia.ca/lede/wp-content/uploads/2024/09/18581592_10155403529061055_8240563011649656197_n.jpg", 📺 ⏳ 08:00-10:30 WIB - NBA Basketball
-https://bwifi.my.id/5menit.mp4?m=nbabasketball_1798272000.0
-#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/NBA_TV.svg/1200px-NBA_TV.svg.png", 📺 ⏳ 08:00-10:00 WIB - NBA Playback
-https://bwifi.my.id/5menit.mp4?m=nbaplayback_1798272000.0
-#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTSCaqcY24706lMrLyVT8H35bpvwyRlTp6cQ&s", 📺 ⏳ 08:00-10:30 WIB - Nba '27: SPU v NYK
-https://bwifi.my.id/5menit.mp4?m=nba27spunyk_1798272000.0
-#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://i.imgur.com/pENNs2M.png", 📺 ⏳ 08:00-10:00 WIB - Bare Knuckle Fighting Championship. BKFC 38: Nguyen vs Straus
-https://bwifi.my.id/5menit.mp4?m=bareknucklefightingchampionshipbkfc38nguyenstraus_1798272000.0
-#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhT6vvW98IQjV4K_2HTkwuqus_nFT07PTyUNe2XkwHPuSBqzmijljKlXMMYSl_tr-tkABbK5eeD4Ac4cdx2uYaRMcDaGWHbmXRnxSQtMK_NicZmYzsN8k2W1n3xZVDnAO4SrA5dgfPLAjaZe2voKJD_epRcEOztMw1CmVyVN4qlMIpQQpbFlaA1Qd1YPhPc/s700/BEIN%20SPORTS%201%20ID.png", 🇮🇩 ⏳ 08:10-10:40 WIB - Basket-ball : NBA
-https://bwifi.my.id/5menit.mp4?m=basketballnba_1798272600.0
-#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi8PTewlflhO6NctO37AxButKfVN9WgQW4xLdXp0EBl0bicbPUn47KkrL6-VtFNIG2bX40jBE1ZuliSvyBJ41gBOfTuTRlh-OYRSuZkXCUnXA62D-sNsAx6-upXdXZVu-gSnb28mmFhv9qtS-IRgRzNji3eRtBX7u-ei2QITW8sqDNnBEZl30aM20eIR4as/s700/BEIN%20SPORTS%203%20ID.png", 🇮🇩 ⏳ 08:30-10:30 WIB - Volley-ball : Alterna VOLSTAR
-https://bwifi.my.id/5menit.mp4?m=volleyballalternavolstar_1798273800.0
-#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://www.bellmedia.ca/lede/wp-content/uploads/2024/09/18581592_10155403529061055_8240563011649656197_n.jpg", 📺 ⏳ 09:00-12:00 WIB - NFL Football
-https://bwifi.my.id/5menit.mp4?m=nflfootball_1798275600.0
-#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://i.ibb.co.com/Lzkztmpw/TntSPORTS3.png", 📺 ⏳ 09:00-10:15 WIB - Lewis Moody vs MND
-https://bwifi.my.id/5menit.mp4?m=lewismoodymnd_1798275600.0
-#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiOw3sxZxHYU3-JZ05Zbj_t1O5qo1o0KtW9P0f87IkPA&s=10", 📺 ⏳ 09:00-11:00 WIB - St. Mirren – Heart of Midlothian. Scottish Premiership Football
-https://bwifi.my.id/5menit.mp4?m=stmirrenheartofmidlothianscottishpremiershipfootball_1798275600.0
-#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgA36fPDPo5-gkfSXOAMP-NFjk6ve9V4aaumH7ogbl_raC3zc2cM4VIbua3J5KOkPIVOpy1iHcmqSA0wMArWRkO5_cCPmQSrC4PZn-fdB2PchBeUCSx2Wb8MYZ7q1z6DYin2W5iMVdYf5IBt1o0uqgGSBpkdTBicx49sA-pDO579GQNjVphyoYV5pJNSfr0/s700/FOOTBALL.png", 🇮🇩 ⏳ 10:00-12:00 WIB - Trophée des Champions. RC Lens vs. Paris Saint-Germain
-https://bwifi.my.id/5menit.mp4?m=trophedeschampionsrclensparissaintgermain_1798279200.0
-#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://i.imgur.com/pENNs2M.png", 📺 ⏳ 10:00-12:00 WIB - Bare Knuckle Fighting Championship. BKFC 41: Perry vs Rockhold
-https://bwifi.my.id/5menit.mp4?m=bareknucklefightingchampionshipbkfc41perryrockhold_1798279200.0
-#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://www.bellmedia.ca/lede/wp-content/uploads/2024/09/18581592_10155403529061055_8240563011649656197_n.jpg", 📺 ⏳ 10:30-13:00 WIB - NBA Basketball
-https://bwifi.my.id/5menit.mp4?m=nbabasketball_1798281000.0
-#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhT6vvW98IQjV4K_2HTkwuqus_nFT07PTyUNe2XkwHPuSBqzmijljKlXMMYSl_tr-tkABbK5eeD4Ac4cdx2uYaRMcDaGWHbmXRnxSQtMK_NicZmYzsN8k2W1n3xZVDnAO4SrA5dgfPLAjaZe2voKJD_epRcEOztMw1CmVyVN4qlMIpQQpbFlaA1Qd1YPhPc/s700/BEIN%20SPORTS%201%20ID.png", 🇮🇩 ⏳ 10:40-13:10 WIB - Basket-ball : NBA
-https://bwifi.my.id/5menit.mp4?m=basketballnba_1798281600.0
-#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://shorter.me/YVfIC", 📺 ⏳ 11:30-13:45 WIB - CA Rosario Central – CA River Plate. Liga Profesional Clausura (Finale)
-https://bwifi.my.id/5menit.mp4?m=carosariocentralcariverplateligaprofesionalclausura_1798284600.0
-#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://www.visionplus.id/images/repository/264/845264-SNAPSHOT-m.jpg", 📺 ⏳ 12:00-14:00 WIB - • 26/12/2026)
-https://bwifi.my.id/5menit.mp4?m=26122026_1798286400.0
-#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://www.tvdigitaldivide.it/wp-content/uploads/2022/07/dazn-eleven-sports.jpg?ezimgfmt=rs:372x258/rscb1/ngcb1/notWebP", 📺 ⏳ 12:00-13:05 WIB - Montmelo: Race 3 – F4 Spanish Championship
-https://bwifi.my.id/5menit.mp4?m=montmelorace3f4spanishchampionship_1798286400.0
-#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/NBA_TV.svg/1200px-NBA_TV.svg.png", 📺 ⏳ 12:00-14:00 WIB - NBA Playback – Cleveland Cavaliers vs New York Knicks
-https://bwifi.my.id/5menit.mp4?m=nbaplaybackclevelandcavaliersnewyorkknicks_1798286400.0
-#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://i.imgur.com/pENNs2M.png", 📺 ⏳ 12:00-14:00 WIB - Bare Knuckle Fighting Championship. BKFC 42
-https://bwifi.my.id/5menit.mp4?m=bareknucklefightingchampionshipbkfc_1798286400.0
+#EXTINF:-1 group-logo="https://global-cdn.cdnx.tech/football/competition/16e09c13832d48afbb8a542a8628ed1c.png" group-title="🔴 SEDANG TAYANG" tvg-id="" tvg-logo="https://global-cdn.cdnx.tech/football/team/6d2cab607ba1b908c2c71225581b06ee.png", 🇦🇺 🔴 11:15-13:15 WIB - ] — Australia W-League
+#EXTVLCOPT:http-referer=https://vsc-apidev.helizones.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://aspaltvpasti.top/xxx/play.m3u8?ch=dWdnY2Y6Ly9mZ25ndmJhMS10eWJvbnkucm9ucHlic3JhLmJldC91eWYvem5sbi0wOTU0cDRuNjI3NjJuOTM4NnNxOTRzNjkuejNoOHxFcnNyZXJlPXVnZ2NmOi8vaWZwLW5jdnFyaS51cnl2bWJhcmYucGJ6LyZCZXZ0dmE9dWdnY2Y6Ly9pZnAtbmN2cXJpLnVyeXZtYmFyZi5wYnomSGZyZS1OdHJhZz1aYm12eXluJTJTNS4wKyUyOEp2YXFiamYrQUcrMTAuMCUzTytKdmE2NCUzTytrNjQlMjkrTmNjeXJKcm9YdmclMlM1MzcuMzYrJTI4WFVHWlklMlAreXZ4citUcnB4YiUyOStQdWVienIlMlMxMjAuMC4wLjArRm5zbmV2JTJTNTM3LjM2fDE3OTg4NjcyNjA
+#EXTINF:-1 group-logo="https://global-cdn.cdnx.tech/football/competition/2306ef7d4d452c1bd2871e89e91ffc83.jpg" group-title="🔴 SEDANG TAYANG" tvg-id="" tvg-logo="https://global-cdn.cdnx.tech/football/team/658bb260bf2d0692e2cfdd34f68c9a82.png", 📺 🔴 11:30-13:30 WIB - ] — Chinese Taiwan Mulan Football League
+#EXTVLCOPT:http-referer=https://vsc-apidev.helizones.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://aspaltvpasti.top/xxx/play.m3u8?ch=dWdnY2Y6Ly9mZ25ndmJhMS10eWJvbnkucm9ucHlic3JhLmJldC91eWYvem5sbi01NTJyMzJucDc5MzQwMDduc3E3NnMxNzkuejNoOHxFcnNyZXJlPXVnZ2NmOi8vaWZwLW5jdnFyaS51cnl2bWJhcmYucGJ6LyZCZXZ0dmE9dWdnY2Y6Ly9pZnAtbmN2cXJpLnVyeXZtYmFyZi5wYnomSGZyZS1OdHJhZz1aYm12eXluJTJTNS4wKyUyOEp2YXFiamYrQUcrMTAuMCUzTytKdmE2NCUzTytrNjQlMjkrTmNjeXJKcm9YdmclMlM1MzcuMzYrJTI4WFVHWlklMlAreXZ4citUcnB4YiUyOStQdWVienIlMlMxMjAuMC4wLjArRm5zbmV2JTJTNTM3LjM2fDE3OTg4NjcyNjA
+#EXTINF:-1 group-title="🔴 SEDANG TAYANG" tvg-id="584773" tvg-logo="https://shorter.me/YVfIC", 📺 🔴 11:30-13:45 WIB - CA Rosario Central – CA River Plate. Liga Profesional Clausura (Finale) [Sportdigital Fussball DE]
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
+https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
+#EXTINF:-1 group-title="🔴 SEDANG TAYANG" tvg-id="" tvg-logo="https://www.visionplus.id/images/repository/264/845264-SNAPSHOT-m.jpg", 📺 🔴 12:00-14:00 WIB - • 26/12/2026)
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://aspaltvpasti.top/xxx/license?ch=dWdnY2Y6Ly95M2kuem55dmF0LmN5L3Flei9hYl8xMTN8MTc5ODg2NzI2MA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://visionplus.id/
+https://aspaltvpasti.top/xxx/play.mpd?ch=dWdnY2Y6Ly9xM28waTdzdHRoNW1qei5weWJocXNlYmFnLmFyZy9iaGcvaTEvcTJwNjhuM3FzbzY0NDgwOG80MTZvcTkwcXBwOTJxNXMvdmFxcmsuemNxfDE3OTg4NjcyNjA
+#EXTINF:-1 group-title="🔴 SEDANG TAYANG" tvg-id="410323" tvg-logo="https://www.tvdigitaldivide.it/wp-content/uploads/2022/07/dazn-eleven-sports.jpg?ezimgfmt=rs:372x258/rscb1/ngcb1/notWebP", 📺 🔴 12:00-13:05 WIB - Montmelo: Race 3 – F4 Spanish Championship [DAZN SPORT PT 2]
+https://raw.githubusercontent.com/B-inal-123/s-eropa/inal-22/ElevenPT2.m3u8
+#EXTINF:-1 group-title="🔴 SEDANG TAYANG" tvg-id="410323" tvg-logo="https://www.tvdigitaldivide.it/wp-content/uploads/2022/07/dazn-eleven-sports.jpg?ezimgfmt=rs:372x258/rscb1/ngcb1/notWebP", 📺 🔴 12:00-13:05 WIB - Montmelo: Race 3 – F4 Spanish Championship [DAZN SPORT PT 3]
+https://raw.githubusercontent.com/B-inal-123/s-eropa/inal-22/ElevenPT3.m3u8
+#EXTINF:-1 group-title="🔴 SEDANG TAYANG" tvg-id="540046" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/NBA_TV.svg/1200px-NBA_TV.svg.png", 📺 🔴 12:00-14:00 WIB - NBA Playback – Cleveland Cavaliers vs New York Knicks [NBA TV]
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=84077d18bcf234a42de3745be106a87f:aee3069c062ec8ee6bfdd32985f287ef
+https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/2jbycgm3g3/out/v1/066dd9325648468c9ecdc8b272370931/cenc.mpd
+#EXTINF:-1 group-title="🔴 SEDANG TAYANG" tvg-id="408644" tvg-logo="https://i.imgur.com/pENNs2M.png", 📺 🔴 12:00-14:00 WIB - Bare Knuckle Fighting Championship. BKFC 42 [FUBO SPORTS NETWORK ðºð¸ ð¨ð¦]
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
+https://otte.cache.aiv-cdn.net/sin-nitro/live/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
+#EXTINF:-1 group-title="🔴 SEDANG TAYANG" tvg-id="497469" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/axtu9e1604073980.png", 📺 🔴 12:15-14:00 WIB - New York Knicks – San Antonio Spurs. Basket: NBA [SPORT KLUB 2 ð­ð·]
+https://raw.githubusercontent.com/B-inal-123/s-eropa/inal-22/SportKlubSL2.m3u8
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://www.bellmedia.ca/lede/wp-content/uploads/2024/09/18581592_10155403529061055_8240563011649656197_n.jpg", 📺 ⏳ 12:30-15:30 WIB - NFL Football
+https://bwifi.my.id/5menit.mp4?m=nflfootball_1798288200.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/0swmzk1604074014.png", 📺 ⏳ 12:30-14:15 WIB - Sydney – Illawarra. Basket – Avstralska liga
+https://bwifi.my.id/5menit.mp4?m=sydneyillawarrabasketavstralskaliga_1798288200.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiWH5yw2zQU3qFEhGfVta7omszlhyphenhyphenRjdcSeGz8k7wzoh_a1VMdEWWMrjnwwmrAS1s1ZJilBDUeSVdJa35jrMGX6G1KJ7G8EwfYRDzcFWBP-ipZXTYkPQBrUDW5sxyJWQHKmKprhLoZ4AsNse7Bx_cjnERvDaqEj1ODMmIfT3YJfw0rwy61DTRmuS-MG7Nzy/s700/SPOTV%202.png", 📺 ⏳ 13:00-15:30 WIB - 2026/27 Longines FEI Jumping World Cup
+https://bwifi.my.id/5menit.mp4?m=202627longinesfeijumpingworldcup_1798290000.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://www.bellmedia.ca/lede/wp-content/uploads/2024/09/18581592_10155403529061055_8240563011649656197_n.jpg", 📺 ⏳ 13:00-15:30 WIB - NBA Basketball
+https://bwifi.my.id/5menit.mp4?m=nbabasketball_1798290000.0
 #EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSF4KY5rRqVRJ6c1lFIYQMwLZ_ti9xm1n2C4JaUu0Y3Uyu-P7H5KZdxBDk&s=10", 📺 ⏳ 13:00-14:00 WIB - CRACOVIA – LECH. POLJSKA LIGA
 https://bwifi.my.id/5menit.mp4?m=cracovialechpoljskaliga_1798290000.0
 #EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://cdn.skor.id/uploads/member/images/news/261126141311-384.jpeg", 📺 ⏳ 13:00-15:00 WIB - HSBC BWF World Tour Finals 2026
 https://bwifi.my.id/5menit.mp4?m=hsbcbwfworldtourfinals_1798290000.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://global-cdn.cdnx.tech/football/team/6378ad630c97b6398b812c53225df352.png", 📺 ⏳ 13:30-15:30 WIB - ] — Sichuan City Football League
+https://bwifi.my.id/5menit.mp4?m=sichuancityfootballleague_1798291800.0
 #EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiOw3sxZxHYU3-JZ05Zbj_t1O5qo1o0KtW9P0f87IkPA&s=10", 📺 ⏳ 13:30-15:30 WIB - Athletic Club – Real Betis. LaLiga
 https://bwifi.my.id/5menit.mp4?m=athleticclubrealbetislaliga_1798291800.0
 #EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://www.visionplus.id/images/repository/260/845260-SNAPSHOT-m.jpg", 📺 ⏳ 14:00-16:00 WIB - • 26/12/2026)
 https://bwifi.my.id/5menit.mp4?m=26122026_1798293600.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://global-cdn.cdnx.tech/football/team/0140309239d885f833152e3d74abcf13.png", 📺 ⏳ 14:00-16:00 WIB - ] — Chinese Taiwan Mulan Football League
+https://bwifi.my.id/5menit.mp4?m=chinesetaiwanmulanfootballleague_1798293600.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://global-cdn.cdnx.tech/football/team/8488d5d93a28b78eaeae55758ad25fb5.png", 🇭🇰 ⏳ 14:00-16:00 WIB - ] — Chinese Hong Kong Senior Challenge Shield
+https://bwifi.my.id/5menit.mp4?m=chinesehongkongseniorchallengeshield_1798293600.0
 #EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://i.imgur.com/pENNs2M.png", 📺 ⏳ 14:00-16:00 WIB - Bare Knuckle Fighting Championship. BKFC 43
 https://bwifi.my.id/5menit.mp4?m=bareknucklefightingchampionshipbkfc_1798293600.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/axtu9e1604073980.png", 📺 ⏳ 14:00-16:00 WIB - Barcelona – Real Sociedad. Sepakbola – Liga Spanyol
+https://bwifi.my.id/5menit.mp4?m=barcelonarealsociedadsepakbolaligaspanyol_1798293600.0
 #EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqJc84whWpP4yJiNDsPaZDMd3fP4KQle7CqxK22S4rdA&s", 📺 ⏳ 14:00-17:30 WIB - NFL
 https://bwifi.my.id/5menit.mp4?m=nfl_1798293600.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/0swmzk1604074014.png", 📺 ⏳ 14:15-16:00 WIB - Behcesehir – Trabzonspor. Basket: Turška liga
+https://bwifi.my.id/5menit.mp4?m=behcesehirtrabzonsporbasketturkaliga_1798294500.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://global-cdn.cdnx.tech/football/team/16c2d7a61e2b6829ac8d3912b4e5357d.png", 📺 ⏳ 14:30-16:30 WIB - ] — Chinese Taiwan Mulan Football League
+https://bwifi.my.id/5menit.mp4?m=chinesetaiwanmulanfootballleague_1798295400.0
 #EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/indonesia/indosiar-id.png?raw=true", 🇮🇩 ⏳ 15:00-17:30 WIB - BRI Super League 2026/27
 https://bwifi.my.id/5menit.mp4?m=brisuperleague2026_1798297200.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://global-cdn.cdnx.tech/football/team/84a37b8347957f306e9ed8f5dcf67a63.png", 📺 ⏳ 15:30-17:30 WIB - ] — Bangladesh Premier League
+https://bwifi.my.id/5menit.mp4?m=bangladeshpremierleague_1798299000.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://global-cdn.cdnx.tech/football/team/09fe2ecf88f68970da755f8655d5da8a.png", 🇮🇩 ⏳ 15:30-17:30 WIB - ] — Indonesian Super League
+https://bwifi.my.id/5menit.mp4?m=indonesiansuperleague_1798299000.0
 #EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiOw3sxZxHYU3-JZ05Zbj_t1O5qo1o0KtW9P0f87IkPA&s=10", 📺 ⏳ 15:30-17:30 WIB - Abu Dhabi T10 League
 https://bwifi.my.id/5menit.mp4?m=abudhabit10league_1798299000.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://global-cdn.cdnx.tech/football/team/9054259e823c101ccfe523cd527c2e5b.png", 🇦🇺 ⏳ 15:40-17:40 WIB - ] — Australia A-League
+https://bwifi.my.id/5menit.mp4?m=australiaaleague_1798299600.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/axtu9e1604073980.png", 📺 ⏳ 16:00-17:45 WIB - Bilbao – Igokea. Basket (M): Liga Champions: 10. krog
+https://bwifi.my.id/5menit.mp4?m=bilbaoigokeabasketligachampions10krog_1798300800.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/0swmzk1604074014.png", 📺 ⏳ 16:00-18:00 WIB - Asteras – PAOK. Sepakbola: Grška liga
+https://bwifi.my.id/5menit.mp4?m=asteraspaoksepakbolagrkaliga_1798300800.0
 #EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiOw3sxZxHYU3-JZ05Zbj_t1O5qo1o0KtW9P0f87IkPA&s=10", 📺 ⏳ 17:00-23:00 WIB - DP World Tour: BMW PGA Championship Day 4
 https://bwifi.my.id/5menit.mp4?m=dpworldtourbmwpgachampionshipday_1798304400.0
 #EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiOw3sxZxHYU3-JZ05Zbj_t1O5qo1o0KtW9P0f87IkPA&s=10", 📺 ⏳ 17:30-19:30 WIB - Abu Dhabi T10 League
 https://bwifi.my.id/5menit.mp4?m=abudhabit10league_1798306200.0
-#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://shorter.me/YVfIC", 📺 ⏳ 17:40-19:55 WIB - Al-Nassr – Al-Ahli. Saudi Super Cup (Finale)
-https://bwifi.my.id/5menit.mp4?m=alnassralahlisaudisupercup_1798306800.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://global-cdn.cdnx.tech/football/team/c10a6d8a8c04761309ec7cf75d2814f0.png", 🇹🇭 ⏳ 18:00-20:00 WIB - ] — Thai League 2
+https://bwifi.my.id/5menit.mp4?m=thaileague_1798308000.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://global-cdn.cdnx.tech/football/team/99dd3ac7267c0e3870d9ad785e6f9661.png", 📺 ⏳ 18:00-20:00 WIB - ] — Vietnam National Champion League
+https://bwifi.my.id/5menit.mp4?m=vietnamnationalchampionleague_1798308000.0
 #EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://mimipipi22.github.io/logo/antik/eurosport2.jpg", 📺 ⏳ 18:00-19:00 WIB - Skilanglauf: Weltcup
 https://bwifi.my.id/5menit.mp4?m=skilanglaufweltcup_1798308000.0
 #EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://wwwimage-tve.cbsstatic.com/base/files/seo/cbs_seo_1200x627_1.jpg", 📺 ⏳ 18:00-20:00 WIB - Brighton And Hove Albion vs Ipswich Town : Premier League 2026/27
 https://bwifi.my.id/5menit.mp4?m=brightonandhovealbionipswichtownpremierleague2026_1798308000.0
 #EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://i.imgur.com/pENNs2M.png", 📺 ⏳ 18:00-21:00 WIB - Bare Knuckle Fighting Championship. BKFC 48: Dodson vs Ridge
 https://bwifi.my.id/5menit.mp4?m=bareknucklefightingchampionshipbkfc48dodsonridge_1798308000.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/0swmzk1604074014.png", 📺 ⏳ 18:00-20:00 WIB - Osasuna – Villarreal. Sepakbola – Liga Spanyol
+https://bwifi.my.id/5menit.mp4?m=osasunavillarrealsepakbolaligaspanyol_1798308000.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://global-cdn.cdnx.tech/football/team/0531d7b245f7958fca4b19150e6ba42f.png", 🇹🇭 ⏳ 18:30-20:30 WIB - ] — Thai League 2
+https://bwifi.my.id/5menit.mp4?m=thaileague_1798309800.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://global-cdn.cdnx.tech/football/team/3304b66faaa7843336b931db14e7fbc7.png", 🇹🇭 ⏳ 19:00-21:00 WIB - ] — Thai League 2
+https://bwifi.my.id/5menit.mp4?m=thaileague_1798311600.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTSCaqcY24706lMrLyVT8H35bpvwyRlTp6cQ&s", 📺 ⏳ 19:00-21:00 WIB - LaLiga '27 MD17: SEV v RAC
+https://bwifi.my.id/5menit.mp4?m=laliga27md17sevrac_1798311600.0
 #EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://global-cdn.cdnx.tech/football/team/608b8974ad512df1293585825bef3cee.png", 🇸🇦 ⏳ 19:25-21:25 WIB - ] — Saudi Arabia Division 1
 https://bwifi.my.id/5menit.mp4?m=saudiarabiadivision_1798313100.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://global-cdn.cdnx.tech/football/team/2c3f4f15f3330c4ea9ea9638ae5fb9ce.png", 🇬🇧 ⏳ 19:30-21:30 WIB - ] — English Football League Championship
+https://bwifi.my.id/5menit.mp4?m=englishfootballleaguechampionship_1798313400.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://global-cdn.cdnx.tech/football/team/6d47608afcb619500a6e00ebf618e95a.png", 🇹🇭 ⏳ 19:30-21:30 WIB - ] — Thai League 2
+https://bwifi.my.id/5menit.mp4?m=thaileague_1798313400.0
 #EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://global-cdn.cdnx.tech/football/team/47edbc8776467d4a14314c82b25344ab.png", 🇸🇦 ⏳ 19:45-21:45 WIB - ] — Saudi Arabia Division 1
 https://bwifi.my.id/5menit.mp4?m=saudiarabiadivision_1798314300.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://global-cdn.cdnx.tech/football/team/8ed33aff2d8a774cb34e7e1bb75cc164.png", 📺 ⏳ 20:00-22:00 WIB - ] — Israel Cup
+https://bwifi.my.id/5menit.mp4?m=israelcup_1798315200.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://global-cdn.cdnx.tech/football/team/50b4f0f8fd9dcf8f5251c5394e276626.png", 📺 ⏳ 20:00-22:00 WIB - ] — Azerbaijan First Division
+https://bwifi.my.id/5menit.mp4?m=azerbaijanfirstdivision_1798315200.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://wwwimage-tve.cbsstatic.com/base/files/seo/cbs_seo_1200x627_1.jpg", 📺 ⏳ 20:00-22:00 WIB - Nottingham Forest vs Everton : Premier League 2026/27
+https://bwifi.my.id/5menit.mp4?m=nottinghamforestevertonpremierleague2026_1798315200.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/0swmzk1604074014.png", 📺 ⏳ 20:00-21:30 WIB - Galatasaray – Cibona. Basket (M): Liga Champions: 10. krog
+https://bwifi.my.id/5menit.mp4?m=galatasaraycibonabasketligachampions10krog_1798315200.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://mimipipi22.github.io/logo/antik/eurosport2.jpg", 📺 ⏳ 21:00-22:00 WIB - Ski alpin: Weltcup
+https://bwifi.my.id/5menit.mp4?m=skialpinweltcup_1798318800.0
 #EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://i.imgur.com/pENNs2M.png", 📺 ⏳ 21:00-23:00 WIB - Bare Knuckle Fighting Championship. BKFC 49: Slaveski vs Lindsey
 https://bwifi.my.id/5menit.mp4?m=bareknucklefightingchampionshipbkfc49slaveskilindsey_1798318800.0
 #EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiOw3sxZxHYU3-JZ05Zbj_t1O5qo1o0KtW9P0f87IkPA&s=10", 📺 ⏳ 21:00-23:00 WIB - Stade Français Paris – Northampton Saints. European Rugby Champions Cup
 https://bwifi.my.id/5menit.mp4?m=stadefranaisparisnorthamptonsaintseuropeanrugbychampionscup_1798318800.0
-#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgA36fPDPo5-gkfSXOAMP-NFjk6ve9V4aaumH7ogbl_raC3zc2cM4VIbua3J5KOkPIVOpy1iHcmqSA0wMArWRkO5_cCPmQSrC4PZn-fdB2PchBeUCSx2Wb8MYZ7q1z6DYin2W5iMVdYf5IBt1o0uqgGSBpkdTBicx49sA-pDO579GQNjVphyoYV5pJNSfr0/s700/FOOTBALL.png", 🇮🇩 ⏳ 22:00-07:00 WIB - FIFA Intercontinental Cup. Palmeiras vs. Mamelodi Sundowns
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/axtu9e1604073980.png", 📺 ⏳ 21:15-23:15 WIB - Rayo Vallecano – Malaga. Sepakbola – Liga Spanyol
+https://bwifi.my.id/5menit.mp4?m=rayovallecanomalagasepakbolaligaspanyol_1798319700.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/0swmzk1604074014.png", 📺 ⏳ 21:30-23:00 WIB - Crvena zvezda – Baskonia. Basket: Evroliga: 19. krog
+https://bwifi.my.id/5menit.mp4?m=crvenazvezdabaskoniabasketevroliga19krog_1798320600.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgA36fPDPo5-gkfSXOAMP-NFjk6ve9V4aaumH7ogbl_raC3zc2cM4VIbua3J5KOkPIVOpy1iHcmqSA0wMArWRkO5_cCPmQSrC4PZn-fdB2PchBeUCSx2Wb8MYZ7q1z6DYin2W5iMVdYf5IBt1o0uqgGSBpkdTBicx49sA-pDO579GQNjVphyoYV5pJNSfr0/s700/FOOTBALL.png", 🇮🇩 ⏳ 22:00-00:00 WIB - FIFA Intercontinental Cup. Palmeiras vs. Mamelodi Sundowns
 https://bwifi.my.id/5menit.mp4?m=fifaintercontinentalcuppalmeirasmamelodisundowns_1798322400.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://global-cdn.cdnx.tech/football/team/5759932ca2512c6701d86dfbd58380a7.png", 🇬🇧 ⏳ 22:00-00:00 WIB - ] — English Football League Championship
+https://bwifi.my.id/5menit.mp4?m=englishfootballleaguechampionship_1798322400.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://global-cdn.cdnx.tech/football/team/b4cce79ae59a43c0bca1de733c049f97.png", 🇬🇧 ⏳ 22:00-00:00 WIB - ] — English Football League One
+https://bwifi.my.id/5menit.mp4?m=englishfootballleagueone_1798322400.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://global-cdn.cdnx.tech/football/team/3103443ceef99c41b14ecbbb31f14261.png", 📺 ⏳ 22:00-00:00 WIB - ] — Scottish Premiership
+https://bwifi.my.id/5menit.mp4?m=scottishpremiership_1798322400.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://global-cdn.cdnx.tech/football/team/d73fc6a782904bb6819be4e0e86e8a55.png", 📺 ⏳ 22:00-00:00 WIB - ] — Jordan Premier League
+https://bwifi.my.id/5menit.mp4?m=jordanpremierleague_1798322400.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://global-cdn.cdnx.tech/football/team/e9cc8905877622c4a5e94905567fd889.png", 📺 ⏳ 22:00-00:00 WIB - ] — Scottish Championship
+https://bwifi.my.id/5menit.mp4?m=scottishchampionship_1798322400.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://global-cdn.cdnx.tech/football/team/6602cc46045f8575bf620823f92ddadf.png", 📺 ⏳ 22:00-00:00 WIB - ] — Bahrain Premier League
+https://bwifi.my.id/5menit.mp4?m=bahrainpremierleague_1798322400.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://mimipipi22.github.io/logo/antik/eurosport2.jpg", 📺 ⏳ 22:00-23:00 WIB - Ski alpin: Weltcup
+https://bwifi.my.id/5menit.mp4?m=skialpinweltcup_1798322400.0
 #EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://wwwimage-tve.cbsstatic.com/base/files/seo/cbs_seo_1200x627_1.jpg", 📺 ⏳ 22:00-00:00 WIB - Sunderland vs Crystal Palace : Premier League 2026/27
 https://bwifi.my.id/5menit.mp4?m=sunderlandcrystalpalacepremierleague2026_1798322400.0
 #EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://global-cdn.cdnx.tech/football/team/b510505e58cd138df949e152ab1c85f4.png", 🇸🇦 ⏳ 22:25-00:25 WIB - ] — Saudi Arabia Division 1
 https://bwifi.my.id/5menit.mp4?m=saudiarabiadivision_1798323900.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://global-cdn.cdnx.tech/football/team/3c4ff31dfe38cb365d0e9dec69bc262e.png", 📺 ⏳ 22:30-00:30 WIB - ] — Israel Cup
+https://bwifi.my.id/5menit.mp4?m=israelcup_1798324200.0
 #EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://www.visionplus.id/images/repository/780/828780-SNAPSHOT-m.jpg", 📺 ⏳ 22:55-00:55 WIB - • 27/12/2026)
 https://bwifi.my.id/5menit.mp4?m=27122026_1798325700.0
-#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://i.imgur.com/pENNs2M.png", 📺 ⏳ 23:00-07:00 WIB - Bare Knuckle Fighting Championship. BKFC 53: Mundell vs Coltrane
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://mimipipi22.github.io/logo/antik/eurosport2.jpg", 📺 ⏳ 23:00-00:00 WIB - Ski alpin: Weltcup
+https://bwifi.my.id/5menit.mp4?m=skialpinweltcup_1798326000.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://i.imgur.com/pENNs2M.png", 📺 ⏳ 23:00-01:00 WIB - Bare Knuckle Fighting Championship. BKFC 53: Mundell vs Coltrane
 https://bwifi.my.id/5menit.mp4?m=bareknucklefightingchampionshipbkfc53mundellcoltrane_1798326000.0
-#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiOw3sxZxHYU3-JZ05Zbj_t1O5qo1o0KtW9P0f87IkPA&s=10", 📺 ⏳ 23:00-07:00 WIB - Glasgow Warriors – Section Paloise. European Rugby Champions Cup
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiOw3sxZxHYU3-JZ05Zbj_t1O5qo1o0KtW9P0f87IkPA&s=10", 📺 ⏳ 23:00-01:00 WIB - Glasgow Warriors – Section Paloise. European Rugby Champions Cup
 https://bwifi.my.id/5menit.mp4?m=glasgowwarriorssectionpaloiseeuropeanrugbychampionscup_1798326000.0
 #EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/83/DSports2.png", 📺 ⏳ 23:15-00:15 WIB - SLS - Liga Mundial de Skate Street: Final Feminina
 https://bwifi.my.id/5menit.mp4?m=slsligamundialdeskatestreetfinalfeminina_1798326900.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgA36fPDPo5-gkfSXOAMP-NFjk6ve9V4aaumH7ogbl_raC3zc2cM4VIbua3J5KOkPIVOpy1iHcmqSA0wMArWRkO5_cCPmQSrC4PZn-fdB2PchBeUCSx2Wb8MYZ7q1z6DYin2W5iMVdYf5IBt1o0uqgGSBpkdTBicx49sA-pDO579GQNjVphyoYV5pJNSfr0/s700/FOOTBALL.png", 🇮🇩 ⏳ 00:00-02:00 WIB - FIFA Intercontinental Cup. Final: Paris Saint-Germain vs. Mamelodi Sundowns
+https://bwifi.my.id/5menit.mp4?m=fifaintercontinentalcupfinalparissaintgermainmamelodisundowns_1798329600.0
 #EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/83/DSports2.png", 📺 ⏳ 00:15-01:15 WIB - SLS - Liga Mundial de Skate Street: Final Masculina
 https://bwifi.my.id/5menit.mp4?m=slsligamundialdeskatestreetfinalmasculina_1798330500.0
 #EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/indonesia/sctv-id.png?raw=true", 📺 ⏳ 00:30-03:00 WIB - Premier League
 https://bwifi.my.id/5menit.mp4?m=premierleague_1798331400.0
 #EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjvsA0eX0cYe_h_rs0Kq5EzuceKR9ebt0KLkdunqy3HnNSp9hEI5HGzYO9omOJNdXREpDP3Pv2iUh6p0Og761HTBAZDc6OAelCOnwkR2n9s-qqUBdv_71jMhSV24i8tIZn0aiDaP4_tXRkwKeSMIJoMW2H1MBPbeImXFPvchRoQPyxRq3SNw-6olichhXKj/s700/MOJI.png", 📺 ⏳ 00:40-03:00 WIB - SEA V Cup 2026
 https://bwifi.my.id/5menit.mp4?m=seacup_1798332000.0
-#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://global-cdn.cdnx.tech/football/team/6ee72ef6dd0d994c0fd5fb7d82d5acc9.png", 🇬🇧 ⏳ 01:00-03:00 WIB - ] — English Football League Championship
-https://bwifi.my.id/5menit.mp4?m=englishfootballleaguechampionship_1798333200.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://global-cdn.cdnx.tech/football/team/5da78e97ba945c99ab2f90ca5ce8f825.png", 📺 ⏳ 00:45-02:45 WIB - ] — Scottish Premiership
+https://bwifi.my.id/5menit.mp4?m=scottishpremiership_1798332300.0
 #EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://global-cdn.cdnx.tech/football/team/a5caa04e895b6b33ba8e816522795c30.png", 📺 ⏳ 01:00-03:00 WIB - ] — Portuguese Primeria Liga
 https://bwifi.my.id/5menit.mp4?m=portugueseprimerialiga_1798333200.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://wwwimage-tve.cbsstatic.com/base/files/seo/cbs_seo_1200x627_1.jpg", 📺 ⏳ 01:00-03:00 WIB - Liverpool vs Tottenham Hotspur : Premier League 2026/27
+https://bwifi.my.id/5menit.mp4?m=liverpooltottenhamhotspurpremierleague2026_1798333200.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/axtu9e1604073980.png", 📺 ⏳ 01:30-03:30 WIB - Olympiacos – AEK. Sepakbola: Grška liga
+https://bwifi.my.id/5menit.mp4?m=olympiacosaeksepakbolagrkaliga_1798335000.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiOw3sxZxHYU3-JZ05Zbj_t1O5qo1o0KtW9P0f87IkPA&s=10", 📺 ⏳ 01:30-03:30 WIB - Scottish League Cup
+https://bwifi.my.id/5menit.mp4?m=scottishleaguecup_1798335000.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgA36fPDPo5-gkfSXOAMP-NFjk6ve9V4aaumH7ogbl_raC3zc2cM4VIbua3J5KOkPIVOpy1iHcmqSA0wMArWRkO5_cCPmQSrC4PZn-fdB2PchBeUCSx2Wb8MYZ7q1z6DYin2W5iMVdYf5IBt1o0uqgGSBpkdTBicx49sA-pDO579GQNjVphyoYV5pJNSfr0/s700/FOOTBALL.png", 🇮🇩 ⏳ 02:00-03:00 WIB - Footvolley. Pro Tour: Hollywood Beach
+https://bwifi.my.id/5menit.mp4?m=footvolleyprotourhollywoodbeach_1798336800.0
 #EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://i.ibb.co.com/7dNPfNGB/TntSPORTS1.png", 📺 ⏳ 02:00-06:00 WIB - Premier League
 https://bwifi.my.id/5menit.mp4?m=premierleague_1798336800.0
 #EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://global-cdn.cdnx.tech/football/team/8b22ab4041e666b996a2d96f20dea707.png", 🇬🇧 ⏳ 02:30-04:30 WIB - ] — English Premier League
 https://bwifi.my.id/5menit.mp4?m=englishpremierleague_1798338600.0
-#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://global-cdn.cdnx.tech/football/team/e76b7c07aa13158e4041c101a87578dc.png", 🇬🇧 ⏳ 02:45-04:45 WIB - ] — English Football League Championship
-https://bwifi.my.id/5menit.mp4?m=englishfootballleaguechampionship_1798339500.0
 #EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/indonesia/sctv-id.png?raw=true", 📺 ⏳ 03:00-05:00 WIB - Premier League
 https://bwifi.my.id/5menit.mp4?m=premierleague_1798340400.0
 #EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://wwwimage-tve.cbsstatic.com/base/files/seo/cbs_seo_1200x627_1.jpg", 📺 ⏳ 03:00-05:00 WIB - Arsenal vs Manchester United : Premier League 2026/27
 https://bwifi.my.id/5menit.mp4?m=arsenalmanchesterunitedpremierleague2026_1798340400.0
 #EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjvsA0eX0cYe_h_rs0Kq5EzuceKR9ebt0KLkdunqy3HnNSp9hEI5HGzYO9omOJNdXREpDP3Pv2iUh6p0Og761HTBAZDc6OAelCOnwkR2n9s-qqUBdv_71jMhSV24i8tIZn0aiDaP4_tXRkwKeSMIJoMW2H1MBPbeImXFPvchRoQPyxRq3SNw-6olichhXKj/s700/MOJI.png", 📺 ⏳ 03:00-05:30 WIB - Premier League () - Aston Villa vs Leeds United
 https://bwifi.my.id/5menit.mp4?m=premierleagueastonvillaleedsunited_1798340400.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://global-cdn.cdnx.tech/football/team/9592d1e0be6375b9e6c5ef169b7aa864.png", 🇬🇧 ⏳ 03:15-05:15 WIB - ] — English Premier League
+https://bwifi.my.id/5menit.mp4?m=englishpremierleague_1798341300.0
 #EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://mimipipi22.github.io/logo/antik/eurosport1.jpg", 📺 ⏳ 03:30-04:50 WIB - Cyclocross: Weltcup
 https://bwifi.my.id/5menit.mp4?m=cyclocrossweltcup_1798342200.0
 #EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://i.imgur.com/LGNjMKR.png", 📺 ⏳ 03:30-05:30 WIB - EFL Championship
 https://bwifi.my.id/5menit.mp4?m=eflchampionship_1798342200.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://global-cdn.cdnx.tech/football/team/78360445c12fa3fdc8b489486fff4eb6.png", 📺 ⏳ 03:45-05:45 WIB - ] — Portuguese Primeria Liga
+https://bwifi.my.id/5menit.mp4?m=portugueseprimerialiga_1798343100.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSF4KY5rRqVRJ6c1lFIYQMwLZ_ti9xm1n2C4JaUu0Y3Uyu-P7H5KZdxBDk&s=10", 📺 ⏳ 04:00-06:00 WIB - NICE – LENS. Liga Prancis
+https://bwifi.my.id/5menit.mp4?m=nicelensligaprancis_1798344000.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiOw3sxZxHYU3-JZ05Zbj_t1O5qo1o0KtW9P0f87IkPA&s=10", 📺 ⏳ 04:30-06:30 WIB - Leicester Tigers – ASM Clermont. European Rugby Champions Cup
+https://bwifi.my.id/5menit.mp4?m=leicestertigersasmclermonteuropeanrugbychampionscup_1798345800.0
 #EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://mimipipi22.github.io/logo/antik/eurosport1.jpg", 📺 ⏳ 05:00-06:30 WIB - Cyclocross: Weltcup
 https://bwifi.my.id/5menit.mp4?m=cyclocrossweltcup_1798347600.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://www.tvdigitaldivide.it/wp-content/uploads/2022/07/dazn-eleven-sports.jpg?ezimgfmt=rs:372x258/rscb1/ngcb1/notWebP", 📺 ⏳ 05:00-05:35 WIB - Espanha: Superpole – Superbike World Championship
+https://bwifi.my.id/5menit.mp4?m=espanhasuperpolesuperbikeworldchampionship_1798347600.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/0swmzk1604074014.png", 📺 ⏳ 05:00-06:45 WIB - ⋗ Trefl – Olsztyn. Voli – Poljska liga
+https://bwifi.my.id/5menit.mp4?m=treflolsztynvolipoljskaliga_1798347600.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://www.tvdigitaldivide.it/wp-content/uploads/2022/07/dazn-eleven-sports.jpg?ezimgfmt=rs:372x258/rscb1/ngcb1/notWebP", 📺 ⏳ 05:35-06:35 WIB - Espanha: Corrida 1 – Superbike World Championship
+https://bwifi.my.id/5menit.mp4?m=espanhacorrida1superbikeworldchampionship_1798349700.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://shorter.me/YVfIC", 📺 ⏳ 05:55-07:55 WIB - FC Porto – Sporting Lissabon. Primeira Liga (12. Spieltag)
+https://bwifi.my.id/5menit.mp4?m=fcportosportinglissabonprimeiraliga_1798350900.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgA36fPDPo5-gkfSXOAMP-NFjk6ve9V4aaumH7ogbl_raC3zc2cM4VIbua3J5KOkPIVOpy1iHcmqSA0wMArWRkO5_cCPmQSrC4PZn-fdB2PchBeUCSx2Wb8MYZ7q1z6DYin2W5iMVdYf5IBt1o0uqgGSBpkdTBicx49sA-pDO579GQNjVphyoYV5pJNSfr0/s700/FOOTBALL.png", 🇮🇩 ⏳ 06:00-07:00 WIB - Beach Volleyball. Queen & King of the Court: Hamburg, Men's Final
+https://bwifi.my.id/5menit.mp4?m=beachvolleyballqueenkingofthecourthamburgmensfinal_1798351200.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSF4KY5rRqVRJ6c1lFIYQMwLZ_ti9xm1n2C4JaUu0Y3Uyu-P7H5KZdxBDk&s=10", 📺 ⏳ 06:00-08:00 WIB - ⋗ CLUJ – PARTIZAN. ABA LIGA
+https://bwifi.my.id/5menit.mp4?m=clujpartizanabaliga_1798351200.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/axtu9e1604073980.png", 📺 ⏳ 06:00-08:00 WIB - ⋗ Besiktas – Korfez. Basket: Turška liga
+https://bwifi.my.id/5menit.mp4?m=besiktaskorfezbasketturkaliga_1798351200.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://www.tvdigitaldivide.it/wp-content/uploads/2022/07/dazn-eleven-sports.jpg?ezimgfmt=rs:372x258/rscb1/ngcb1/notWebP", 📺 ⏳ 06:35-07:15 WIB - Espanha: Corrida Superpole – Superbike World Championship
+https://bwifi.my.id/5menit.mp4?m=espanhacorridasuperpolesuperbikeworldchampionship_1798353300.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiOw3sxZxHYU3-JZ05Zbj_t1O5qo1o0KtW9P0f87IkPA&s=10", 📺 ⏳ 07:00-09:00 WIB - Wanda Diamond League: Monaco
+https://bwifi.my.id/5menit.mp4?m=wandadiamondleaguemonaco_1798354800.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://www.tvdigitaldivide.it/wp-content/uploads/2022/07/dazn-eleven-sports.jpg?ezimgfmt=rs:372x258/rscb1/ngcb1/notWebP", 📺 ⏳ 07:15-08:30 WIB - Espanha: Corrida 2 – Superbike World Championship
+https://bwifi.my.id/5menit.mp4?m=espanhacorrida2superbikeworldchampionship_1798355700.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/NBA_TV.svg/1200px-NBA_TV.svg.png", 📺 ⏳ 07:30-09:30 WIB - NBA Playback
+https://bwifi.my.id/5menit.mp4?m=nbaplayback_1798356600.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://i.imgur.com/qWiz8mo.png", 🇮🇩 ⏳ 08:00-10:00 WIB - Copa Sudamericana Soccer
+https://bwifi.my.id/5menit.mp4?m=copasudamericanasoccer_1798358400.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://i.imgur.com/pENNs2M.png", 📺 ⏳ 08:00-11:00 WIB - Professional Fighters League. PFL 1: Featherweights and Lightweights
+https://bwifi.my.id/5menit.mp4?m=professionalfightersleaguepfl1featherweightsandlightweights_1798358400.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/axtu9e1604073980.png", 📺 ⏳ 08:00-09:45 WIB - Golden State Warriors – Denver Nuggets. Basket: NBA
+https://bwifi.my.id/5menit.mp4?m=goldenstatewarriorsdenvernuggetsbasketnba_1798358400.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiOw3sxZxHYU3-JZ05Zbj_t1O5qo1o0KtW9P0f87IkPA&s=10", 📺 ⏳ 08:15-11:15 WIB - ⋗ Kilmarnock – Rangers. Scottish Premiership Football
+https://bwifi.my.id/5menit.mp4?m=kilmarnockrangersscottishpremiershipfootball_1798359300.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6Er8-dTVko83l--r0pCyqbfA-BPZz_NfEV0DkosigVg&s", 📺 ⏳ 08:20-14:15 WIB - EWC 25 – League of Legends
+https://bwifi.my.id/5menit.mp4?m=ewc25leagueoflegends_1798359600.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://www.tvdigitaldivide.it/wp-content/uploads/2022/07/dazn-eleven-sports.jpg?ezimgfmt=rs:372x258/rscb1/ngcb1/notWebP", 📺 ⏳ 08:30-09:15 WIB - Porsche Mobil 1 Supercup – Monza: Qualificação – Porsche Supercup
+https://bwifi.my.id/5menit.mp4?m=porschemobil1supercupmonzaqualificaoporschesupercup_1798360200.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://i.ibb.co.com/yJ8TWnb/TntSPORTS4.png group-title=", 📺 ⏳ 08:30-09:15 WIB - MotoGP Films
+https://bwifi.my.id/5menit.mp4?m=motogpfilms_1798360200.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://www.bellmedia.ca/lede/wp-content/uploads/2024/09/18581592_10155403529061055_8240563011649656197_n.jpg", 📺 ⏳ 09:00-11:30 WIB - 2027 IIHF World Junior Championship
+https://bwifi.my.id/5menit.mp4?m=2027iihfworldjuniorchampionship_1798362000.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://www.tvdigitaldivide.it/wp-content/uploads/2022/07/dazn-eleven-sports.jpg?ezimgfmt=rs:372x258/rscb1/ngcb1/notWebP", 📺 ⏳ 09:15-10:15 WIB - Monza: Corrida – Porsche Mobil 1 Supercup
+https://bwifi.my.id/5menit.mp4?m=monzacorridaporschemobil1supercup_1798362900.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/axtu9e1604073980.png", 📺 ⏳ 09:45-10:30 WIB - NBA Action 2026/2027 ┊ 10
+https://bwifi.my.id/5menit.mp4?m=nbaaction20262027_1798364700.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://i.imgur.com/qWiz8mo.png", 🇮🇩 ⏳ 10:00-12:01 WIB - Copa Libertadores Soccer
+https://bwifi.my.id/5menit.mp4?m=copalibertadoressoccer_1798365600.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSF4KY5rRqVRJ6c1lFIYQMwLZ_ti9xm1n2C4JaUu0Y3Uyu-P7H5KZdxBDk&s=10", 📺 ⏳ 10:00-12:00 WIB - ROMA – JUVENTUS. TALIJANSKA LIGA
+https://bwifi.my.id/5menit.mp4?m=romajuventustalijanskaliga_1798365600.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/0swmzk1604074014.png", 📺 ⏳ 10:00-11:45 WIB - Boston Celtics – Miami Heat. Basket: NBA
+https://bwifi.my.id/5menit.mp4?m=bostoncelticsmiamiheatbasketnba_1798365600.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://www.tvdigitaldivide.it/wp-content/uploads/2022/07/dazn-eleven-sports.jpg?ezimgfmt=rs:372x258/rscb1/ngcb1/notWebP", 📺 ⏳ 10:15-12:00 WIB - Abu Dhabi: Corrida 2 – Formula 2
+https://bwifi.my.id/5menit.mp4?m=abudhabicorrida2formula_1798366500.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/axtu9e1604073980.png", 📺 ⏳ 10:30-12:15 WIB - ⋗ Warszawa – Resovia. Voli – Poljska liga (m)
+https://bwifi.my.id/5menit.mp4?m=warszawaresoviavolipoljskaliga_1798367400.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://shorter.me/YVfIC", 📺 ⏳ 11:00-13:00 WIB - Western Sydney Wanderers – Newcastle United Jets. A-League (10. Spieltag)
+https://bwifi.my.id/5menit.mp4?m=westernsydneywanderersnewcastleunitedjetsaleague_1798369200.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://i.imgur.com/pENNs2M.png", 📺 ⏳ 11:00-13:00 WIB - Professional Fighters League. PFL 2: Welterweights and Light Heavyweights, Part 2
+https://bwifi.my.id/5menit.mp4?m=professionalfightersleaguepfl2welterweightsandlightheavyweightspart_1798369200.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://www.bellmedia.ca/lede/wp-content/uploads/2024/09/18581592_10155403529061055_8240563011649656197_n.jpg", 📺 ⏳ 11:30-14:00 WIB - 2027 IIHF World Junior Championship
+https://bwifi.my.id/5menit.mp4?m=2027iihfworldjuniorchampionship_1798371000.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://www.bellmedia.ca/lede/wp-content/uploads/2024/09/18581592_10155403529061055_8240563011649656197_n.jpg", 📺 ⏳ 11:30-12:30 WIB - NFL Saturday Pregame
+https://bwifi.my.id/5menit.mp4?m=nflsaturdaypregame_1798371000.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTSCaqcY24706lMrLyVT8H35bpvwyRlTp6cQ&s", 📺 ⏳ 11:30-14:00 WIB - Nba '27: CHO v HAW
+https://bwifi.my.id/5menit.mp4?m=nba27chohaw_1798371000.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/0swmzk1604074014.png", 📺 ⏳ 11:45-13:30 WIB - Denizli – Fenerbahce. Basket: Turška liga
+https://bwifi.my.id/5menit.mp4?m=denizlifenerbahcebasketturkaliga_1798371900.0
+#EXTINF:-1 group-title="📅 JADWAL HARI INI" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgA36fPDPo5-gkfSXOAMP-NFjk6ve9V4aaumH7ogbl_raC3zc2cM4VIbua3J5KOkPIVOpy1iHcmqSA0wMArWRkO5_cCPmQSrC4PZn-fdB2PchBeUCSx2Wb8MYZ7q1z6DYin2W5iMVdYf5IBt1o0uqgGSBpkdTBicx49sA-pDO579GQNjVphyoYV5pJNSfr0/s700/FOOTBALL.png", 🇮🇩 ⏳ 12:00-13:00 WIB - Footvolley. Pro Tour: From Hollywood Beach, Fla
+https://bwifi.my.id/5menit.mp4?m=footvolleyprotourfromhollywoodbeachfla_1798372800.0
